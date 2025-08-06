@@ -1,6 +1,6 @@
 # RAG Assistant
 
-A Retrieval-Augmented Generation (RAG) system for insurance policy Q&A.
+A Retrieval-Augmented Generation (RAG) system for processing insurance documents and answering queries.
 
 ## Features
 
@@ -8,6 +8,9 @@ A Retrieval-Augmented Generation (RAG) system for insurance policy Q&A.
 - Natural language policy queries
 - Insurance claim evaluation
 - Real-time response generation
+
+## Repository
+https://github.com/Harsh-Kumar14/RAG-Assistance
 
 ## Setup
 
