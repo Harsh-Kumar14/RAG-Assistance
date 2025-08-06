@@ -1,5 +1,5 @@
 import React from 'react';
-import { Brain, MessageCircle } from 'lucide-react';
+import { Brain } from 'lucide-react';
 
 const Header: React.FC = () => {
   return (
@@ -37,10 +37,6 @@ const Header: React.FC = () => {
                 fontWeight: 'bold',
                 color: '#f1f5f9'
               }}>RAG Assistant</h1>
-              <p className="text-sm text-gray-600" style={{
-                fontSize: '0.75rem',
-                color: '#94a3b8'
-              }}>Intelligent Question Answering</p>
             </div>
           </div>
           <div className="flex items-center space-x-2 text-sm text-gray-600" style={{
@@ -50,8 +46,6 @@ const Header: React.FC = () => {
             fontSize: '0.75rem',
             color: '#cbd5e1'
           }}>
-            <MessageCircle className="w-4 h-4" style={{ width: '1rem', height: '1rem' }} />
-            <span>Powered by AI</span>
           </div>
         </div>
       </div>
